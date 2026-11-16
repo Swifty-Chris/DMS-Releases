@@ -8,6 +8,38 @@
         <description>Offizieller Sparkle-Appcast für die DMS App (macOS).</description>
         <language>de</language>
         <item>
+            <title>Version 1.6.117</title>
+            <sparkle:version>1.6.117</sparkle:version>
+            <sparkle:shortVersionString>1.6.117</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <pubDate>Mon, 16 Nov 2026 13:54:56 +0100</pubDate>
+            <description><![CDATA[
+<h2>DMS 1.6.117</h2>
+
+<h3>Architektur-Kalkulator</h3>
+<li>Danwood-Berechnungsgrundlage vom 13. November 2026 mit aktuellen Haustypen übernommen.</li>
+<li>Korrigierte Preise für Dachneigung und CUBE-Wechsel sowie gültige Eingabegrenzen.</li>
+<li>Optionale Dachschalung wird mit eigenem Preis und passendem Hinweis angezeigt.</li>
+<li>Neuer Rechner für die EG-Erhöhung auf 2,67 m bei individuell geplanten Häusern.</li>
+<li>Geänderte Eingaben entfernen veraltete Ergebnisse sofort.</li>
+
+<h3>Synchronisierung und CRM</h3>
+<li>Große Datenbestände werden vollständig in Seiten geladen.</li>
+<li>Lokale Änderungen und fehlgeschlagene Uploads werden zuverlässiger berücksichtigt.</li>
+<li>Weniger doppelte CRM-Abrufe und schnellere Datums- und Listenanzeigen.</li>
+
+<h3>KI-Assistent</h3>
+<li>Bestätigungen bleiben auch bei mehreren laufenden Aufgaben erhalten und werden nacheinander angezeigt.</li>
+<li>Rückfragen benennen den betroffenen Datensatz. Fehlende Bestätigung und abgebrochene Aufgaben verhindern die Ausführung.</li>
+<li>Anmelde-, Berechtigungs- und Guthabenfehler lösen keine unnötigen Modellwechsel mehr aus.</li>
+            ]]></description>
+            <enclosure
+                url="https://github.com/Swifty-Chris/DMS-Releases/releases/download/v1.6.117/DMS-1.6.117.dmg"
+                sparkle:edSignature="IjP0bcrijrhMoeiLA/vjYR0vwxY1tVQFZd/ObKNajuR3owPk+IGRQUfbRCFqJusXxU0RiU5fkgmrPrLHzrKICw=="
+                length="37739201"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.6.116</title>
             <sparkle:version>1.6.116</sparkle:version>
             <sparkle:shortVersionString>1.6.116</sparkle:shortVersionString>
