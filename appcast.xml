@@ -8,6 +8,23 @@
         <description>Offizieller Sparkle-Appcast für die DMS App (macOS).</description>
         <language>de</language>
         <item>
+            <title>Version 1.6.118</title>
+            <sparkle:version>1.6.118</sparkle:version>
+            <sparkle:shortVersionString>1.6.118</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <pubDate>Wed, 16 Dec 2026 23:16:52 +0100</pubDate>
+            <description><![CDATA[
+<h2>DMS 1.6.118</h2>
+
+<p>Unter „Datei teilen“ kannst du DWG-Zeichnungen jetzt über „Dateien“ auswählen oder direkt in das Fenster ziehen. Die Zeichnung bleibt im Originalformat. Nach dem Hochladen kopiert DMS den Freigabelink in die Zwischenablage.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/Swifty-Chris/DMS-Releases/releases/download/v1.6.118/DMS-1.6.118.dmg"
+                sparkle:edSignature="LN/sCbuKbY+yAqieZswHfx2XLUg9I6hdApdqLTrw8ghWUC0piGjzN38Ga1vXpv0BrvotTv/DIr4We5Vr1eXKCg=="
+                length="38385962"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.6.117</title>
             <sparkle:version>1.6.117</sparkle:version>
             <sparkle:shortVersionString>1.6.117</sparkle:shortVersionString>
